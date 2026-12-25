@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>香籤</title>
+<meta name="description" content="抽一張精油牌，讀一首籤詩，配一瓶按摩油。">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="香籤">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F7F2E6" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#1F1914" media="(prefers-color-scheme:dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="app" tabindex="-1"></main>
+<nav class="tabs" aria-label="主選單">
+<button type="button" data-tab="draw"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.2" y="4" width="9.6" height="15.4" rx="1.8" transform="rotate(9 13 12)"/><path d="M7.4 6.2 5 7a1.7 1.7 0 0 0-1.1 2.1l3 9.2"/></svg><span>抽卡</span></button>
+<button type="button" data-tab="mix"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3.5h5M10.3 3.5v4.2L7.2 12a4 4 0 0 0-.7 2.3v4.2a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-4.2a4 4 0 0 0-.7-2.3l-3.1-4.3V3.5M6.6 14.6h10.8"/></svg><span>配方</span></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
