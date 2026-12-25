@@ -2,10 +2,10 @@ import sys,time
 from multiprocessing import Pool
 import make as mk, wc
 from wc import *
-import plants1 as p, plants2 as q, plants3 as t, plant_imm as pi
+import plants1 as p, plants2 as q, plants3 as t, plant_imm as pi, boswellia as bo, santalum as sa
 from PIL import Image
 ORDER=['petitgrain','ylang','bergamot','imm','manuka','turmeric','frankincense','melissa','teatree','sandalwood','orange','sama','ollabae','flowery']
-FN={'petitgrain':(p.petitgrain,(560,560,320)),'bergamot':(p.bergamot,(330,800,330)),'orange':(p.orange,(420,760,340)),'manuka':(p.manuka,(410,560,330)),'ylang':(q.ylang,(420,700,350)),'turmeric':(q.turmeric,(480,820,340)),'frankincense':(q.frankincense,(450,640,330)),'melissa':(q.melissa,(440,640,330)),'teatree':(t.teatree,(450,640,330)),'sandalwood':(t.sandalwood,(490,620,330)),'sama':(t.sama,(452,560,350)),'ollabae':(t.ollabae,(520,640,340)),'flowery':(t.flowery,(452,600,350)),'imm':(None,(446,562,330))}
+FN={'petitgrain':(p.petitgrain,(560,560,320)),'bergamot':(p.bergamot,(330,800,330)),'orange':(p.orange,(420,760,340)),'manuka':(p.manuka,(410,560,330)),'ylang':(q.ylang,(420,700,350)),'turmeric':(q.turmeric,(480,820,340)),'frankincense':(bo.tree,(450,640,330)),'melissa':(q.melissa,(440,640,330)),'teatree':(t.teatree,(450,640,330)),'sandalwood':(sa.tree,(490,620,330)),'sama':(t.sama,(452,560,350)),'ollabae':(t.ollabae,(520,640,340)),'flowery':(t.flowery,(452,600,350)),'imm':(None,(446,562,330))}
 BASE=dict(mk.PAL); BASE['imm']=['#FBE9BE','#F9CE72','#F6B686','#EDA9A8','#C6AACB','#C6D7A4','#D9BE72','#A08F52']; BASE['flowery']=['#F9EFE6','#F8CF92','#F1AFA6','#C9A2D8','#A3AFE6','#B4D3AE','#E8B9CF','#8A8472']
 LAY={'petitgrain':0,'bergamot':1,'orange':2,'manuka':3,'ylang':4,'turmeric':5,'frankincense':6,'melissa':7,'teatree':0,'sandalwood':1,'sama':2,'ollabae':3,'flowery':4,'imm':2}
 LIGHT={1:(.62,['#FDEFE8','#FBD6C2','#F8C6BA','#F2B6CA','#C9C6EC','#DDEBE0','#EAD3BC','#B09A8C']),2:(.60,['#FCE6D2','#F9B585','#F19A80','#DE869E','#B092D0','#EBC7AE','#DCA170','#8F6658']),3:(.66,['#E4E9F8','#F6F0CF','#B3BFEC','#A09DDC','#86A4DC','#B4C8E8','#97AAD2','#55649A']),4:(.60,['#F4F5EF','#EFEDDD','#DAE3D8','#D8D0E0','#BFD2DB','#DAE6E2','#C2CCBE','#87958C'])}
